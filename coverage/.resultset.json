@@ -27,26 +27,24 @@
           null
         ]
       },
-      "/Users/m00nu/todos_coverage_100/app/controllers/application_controller.rb": {
-        "lines": [
-          0,
-          null,
-          0,
-          null,
-          null,
-          0,
-          0
-        ],
-        "branches": {}
-      },
       "/Users/m00nu/todos_coverage_100/app/controllers/todos_controller.rb": {
         "lines": [
-          0,
-          0
-        ],
-        "branches": {}
+          1,
+          null
+        ]
+      },
+      "/Users/m00nu/todos_coverage_100/app/controllers/application_controller.rb": {
+        "lines": [
+          1,
+          null,
+          1,
+          null,
+          null,
+          1,
+          null
+        ]
       }
     },
-    "timestamp": 1763618004
+    "timestamp": 1763618194
   }
 }
