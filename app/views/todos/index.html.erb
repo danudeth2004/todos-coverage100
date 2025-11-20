@@ -1,8 +1,12 @@
 <div class="flex flex-col w-full items-center">
-    <div>
+    <% if flash[:alert] || flash[:notice] %>
+    <div class="absolute top-4 right-4 px-4 py-2 bg-red-400 text-white rounded-lg">
         <%= flash[:alert] %>
+    </div>
+    <div class="absolute top-4 right-4 px-4 py-2 bg-green-400 rounded-lg">
         <%= flash[:notice] %>
     </div>
+    <% end %>
     <div>
         <%= render "form", todo: @todo %>
         <% @todos.each do |todo| %>
