@@ -28,4 +28,15 @@ RSpec.describe "/todos", type: :request do
       expect(response.body).to include("Failed to create Todo")
     end
   end
+
+  describe "PATCH /todos/:id" do
+    before { Todo.create(title: "test-title") }
+    it "updated todo with valid is_completed params" do
+      patch "/todos/#{Todo.first.id}", params: { todo: { is_complete: !Todo.first.is_complete } }
+
+      follow_redirect!
+      expect(Todo.first.is_complete).to eq(true)
+      expect(response.body).to include("Todo updated successfully")
+    end
+  end
 end

@@ -1,0 +1,8 @@
+<div class="flex flex-row justify-between gap-5">
+    <div class="flex flex-row gap-4">
+        <%= form_with model: todo, method: :patch do |form| %>
+        <%= form.submit todo.is_complete ? "/" : "X", class: "size-6 border text-center" %>
+        <% end %>
+        <div><%= todo.title %></div>
+    </div>
+</div>

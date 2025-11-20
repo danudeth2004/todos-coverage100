@@ -1,4 +1,6 @@
 class TodosController < ApplicationController
+  before_action :set_todo, only: %i[ update ]
+
   def index
     @todos = Todo.all
     @todo = Todo.new
@@ -15,7 +17,18 @@ class TodosController < ApplicationController
     end
   end
 
+  def update
+    respond_to do |format|
+      if @todo.update(is_complete: !@todo.is_complete)
+        format.html { redirect_to root_path, notice: "Todo updated successfully" }
+      end
+    end
+  end
+
   private
+    def set_todo
+      @todo = Todo.find_by(id: params[:id])
+    end
     def todo_params
       params.require(:todo).permit(:title)
     end

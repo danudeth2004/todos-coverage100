@@ -1,8 +1,12 @@
-<%= flash[:alert] %>
-<%= flash[:notice] %>
-<div>
-    <%= render partial: "form", locals: { todo: @todo } %>
-    <% @todos.each do |todo| %>
-    <p><%= todo.title %></p>
-    <% end %>
+<div class="flex flex-col w-full items-center">
+    <div>
+        <%= flash[:alert] %>
+        <%= flash[:notice] %>
+    </div>
+    <div>
+        <%= render "form", todo: @todo %>
+        <% @todos.each do |todo| %>
+        <%= render "todo", todo: todo %>
+        <% end %>
+    </div>
 </div>
