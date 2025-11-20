@@ -1,6 +1,32 @@
 {
   "RSpec": {
     "coverage": {
+      "/Users/m00nu/todos_coverage_100/app/helpers/application_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/m00nu/todos_coverage_100/app/helpers/todos_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/m00nu/todos_coverage_100/app/models/todo.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/m00nu/todos_coverage_100/app/models/application_record.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
       "/Users/m00nu/todos_coverage_100/app/controllers/application_controller.rb": {
         "lines": [
           0,
@@ -16,108 +42,11 @@
       "/Users/m00nu/todos_coverage_100/app/controllers/todos_controller.rb": {
         "lines": [
           0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          null,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          null,
-          0,
-          0,
-          0,
-          0,
-          0,
-          null,
-          0,
-          null,
-          0,
-          0,
-          0,
-          null,
-          null,
-          0,
-          0,
-          0,
-          0
-        ],
-        "branches": {}
-      },
-      "/Users/m00nu/todos_coverage_100/app/helpers/application_helper.rb": {
-        "lines": [
-          0,
-          0
-        ],
-        "branches": {}
-      },
-      "/Users/m00nu/todos_coverage_100/app/helpers/todos_helper.rb": {
-        "lines": [
-          0,
-          0
-        ],
-        "branches": {}
-      },
-      "/Users/m00nu/todos_coverage_100/app/models/application_record.rb": {
-        "lines": [
-          0,
-          0,
-          0
-        ],
-        "branches": {}
-      },
-      "/Users/m00nu/todos_coverage_100/app/models/todo.rb": {
-        "lines": [
-          0,
           0
         ],
         "branches": {}
       }
     },
-    "timestamp": 1763616964
+    "timestamp": 1763618004
   }
 }
