@@ -39,4 +39,17 @@ RSpec.describe "/todos", type: :request do
       expect(response.body).to include("Todo updated successfully")
     end
   end
+
+  describe "DELETE /todos/:id" do
+    before { Todo.create(title: "test-title") }
+
+    it "deletes the todo" do
+      todo_count = Todo.count
+      delete "/todos/#{Todo.first.id}"
+
+      follow_redirect!
+      expect(todo_count).not_to eq(Todo.count)
+      expect(response.body).to include("Todo deleted successfully")
+    end
+  end
 end

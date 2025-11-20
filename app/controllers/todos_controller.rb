@@ -1,5 +1,5 @@
 class TodosController < ApplicationController
-  before_action :set_todo, only: %i[ update ]
+  before_action :set_todo, only: %i[ update destroy ]
 
   def index
     @todos = Todo.all
@@ -22,6 +22,14 @@ class TodosController < ApplicationController
       if @todo.update(is_complete: !@todo.is_complete)
         format.html { redirect_to root_path, notice: "Todo updated successfully" }
       end
+    end
+  end
+
+  def destroy
+    @todo.destroy
+
+    respond_to do |format|
+      format.html { redirect_to root_path, notice: "Todo deleted successfully" }
     end
   end
 
