@@ -1,6 +1,6 @@
 <%= form_with model: todo do |form| %>
 <div class="flex flex-row items-center gap-4 mb-8">
-    <%= form.text_field :title, class: "border border-gray-600 rounded-lg py-2 px-4" %>
-    <%= form.submit class: "bg-blue-400 px-4 py-2 rounded-lg shadow-lg hover:bg-blue-300 transition-all cursor-pointer" %>
+    <%= form.text_field :title, class: "border border-gray-600 rounded-lg py-2 px-4", data:{ test_id: "form" } %>
+    <%= form.submit class: "bg-blue-400 px-4 py-2 rounded-lg shadow-lg hover:bg-blue-300 transition-all cursor-pointer", data:{ test_id: "submit" } %>
 </div>
 <% end %>

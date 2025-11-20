@@ -60,6 +60,8 @@ group :development, :test do
   gem "dotenv-rails"
 
   gem "rspec-rails"
+
+  gem "database_cleaner-active_record"
 end
 
 group :development do

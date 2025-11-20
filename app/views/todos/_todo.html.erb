@@ -2,10 +2,10 @@
 <div class="flex flex-row justify-between gap-5 items-center mb-2">
     <div class="flex flex-row gap-4">
         <%= form_with model: todo, method: :patch do |form| %>
-        <%= form.submit todo.is_complete ? "/" : "X", class: "size-6 border text-center" %>
+        <%= form.submit todo.is_complete ? "/" : "X", class: "size-6 border text-center", data: { test_id: "checkbox_#{todo.id}" } %>
         <% end %>
-        <div><%= todo.title %></div>
+        <div data-test-id="todo_<%=todo.id%>"><%= todo.title %></div>
     </div>
-    <%= button_to "Remove", todo_path(todo), method: :delete, class: "bg-red-400 px-3 py-1 rounded-lg shadow-lg hover:bg-red-300 transition-all cursor-pointer" %>
+    <%= button_to "Remove", todo_path(todo), method: :delete, class: "bg-red-400 px-3 py-1 rounded-lg shadow-lg hover:bg-red-300 transition-all cursor-pointer", data: { test_id: "delete_btn_#{todo.id}" } %>
 </div>
 <% end %>
