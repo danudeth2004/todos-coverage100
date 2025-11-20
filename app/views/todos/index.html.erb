@@ -1,4 +1,7 @@
+<%= flash[:alert] %>
+<%= flash[:notice] %>
 <div>
+    <%= render partial: "form", locals: { todo: @todo } %>
     <% @todos.each do |todo| %>
     <p><%= todo.title %></p>
     <% end %>

@@ -11,4 +11,21 @@ RSpec.describe "/todos", type: :request do
       expect(response.body).to include("test-title")
     end
   end
+
+  describe "POST /todos" do
+    it "creates todo with valid params" do
+      post "/todos", params: { todo: { title: "new-title" } }
+      follow_redirect!
+
+      expect(response.body).to include("Todo created successfully")
+      expect(response.body).to include("new-title")
+    end
+
+    it "not create todo with invalid params" do
+      post "/todos", params: { todo: { title: nil } }
+      follow_redirect!
+
+      expect(response.body).to include("Failed to create Todo")
+    end
+  end
 end
