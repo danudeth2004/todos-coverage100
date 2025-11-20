@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: todos_coverage_100_db
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    volumes:
+      - todos_data:/var/lib/postgresql/data
+volumes:
+  todos_data:
