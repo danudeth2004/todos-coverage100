@@ -8,9 +8,13 @@
     </div>
     <% end %>
     <div>
+        <%= turbo_frame_tag "new-todo" do %>
         <%= render "form", todo: @todo %>
+        <% end %>
         <% @todos.each do |todo| %>
+        <%= turbo_frame_tag "todos" do %>
         <%= render "todo", todo: todo %>
+        <% end %>
         <% end %>
     </div>
 </div>
