@@ -3,7 +3,6 @@ Given('create a todo title: {string}') do |title|
 end
 
 Given('user come to see page') do
-  Todo.create(title: "fixed title")
   visit root_path
 end
 
